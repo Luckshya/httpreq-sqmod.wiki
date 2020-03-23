@@ -1,7 +1,7 @@
 Welcome to the httpreq-sqmod wiki!
 
 # Events
-* [HTTP_onDataReceived](https://github.com/Luckshya/httpreq-sqmod/wiki/HTTP_onDataReceived)
+* [SqCore.On().HTTPResponse](https://github.com/Luckshya/httpreq-sqmod/wiki/HTTPResponse)
 # [SqHTTP](https://github.com/Luckshya/httpreq-sqmod/wiki/SqHTTP)
 ## [GetRequest](https://github.com/Luckshya/httpreq-sqmod/wiki/GetRequest)
 * [setURL](https://github.com/Luckshya/httpreq-sqmod/wiki/GetRequest_setURL)
